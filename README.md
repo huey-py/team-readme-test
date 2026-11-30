@@ -3,7 +3,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are taking Computer Science 3 under Section 9-Potassium with Sir Kyle.
 
 
 ## Members
