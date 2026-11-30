@@ -4,7 +4,7 @@
 ## About
 
 We are taking Computer Science 3 under Section 9-Potassium with Sir Kyle.
-
+We are Grade 9 STEM students interested in scientific research and technology.
 
 ## Members
 
