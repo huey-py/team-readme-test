@@ -3,8 +3,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
-
+We are Grade 9 STEM students interested in scientific research and technology.
 
 ## Members
 
