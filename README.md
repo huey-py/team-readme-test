@@ -1,6 +1,14 @@
 
 # Dream Team
 
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+
 ## About
 
 We are taking Computer Science 3 under Section 9-Potassium with Sir Kyle.
