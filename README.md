@@ -28,6 +28,11 @@ We are Grade 9 STEM students interested in scientific research and technology.
 | Monday | 3:00 PM |
 | Wednesday | 4:00 PM |
 
+## Tools We Use
+
+- GitHub
+- Visual Studio Code
+- Google Docs
 
 ## Contact
 
