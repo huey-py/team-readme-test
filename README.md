@@ -21,6 +21,13 @@ We are Grade 9 STEM students interested in scientific research and technology.
 | Student A | Researcher | [huey-py](https://github.com/huey-py) |
 | Student B | Researcher | [xenosium](https://github.com/xenosium) |
 
+## Meeting Schedule
+
+| Day | Time |
+|---|---|
+| Monday | 3:00 PM |
+| Wednesday | 4:00 PM |
+
 
 ## Contact
 
