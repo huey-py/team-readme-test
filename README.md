@@ -21,6 +21,11 @@ We are Grade 9 STEM students interested in scientific research and technology.
 | Student A | Researcher | [huey-py](https://github.com/huey-py) |
 | Student B | Researcher | [xenosium](https://github.com/xenosium) |
 
+## Tools We Use
+
+- GitHub
+- Visual Studio Code
+- Google Docs
 
 ## Contact
 
